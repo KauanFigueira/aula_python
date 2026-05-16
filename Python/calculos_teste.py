@@ -1,11 +1,21 @@
 import math
 
-num1 = input("Escreva um número:")
-num2 = input("Escreva outro número:")
+num1 = int(input("Escreva um número:"))
+num2 = int(input("Escreva outro número:"))
 
-soma    = int(num1)+int(num2)
-divid   = int(num1)/int(num2)
-mult    = int(num1)*int(num2)
+if num1%2 == 0:
+    print(f"O número {num1} é par")
+else:
+    print(f"O número {num1} é impar")
+
+if num2%2 == 0:
+    print(f"O número {num2} é par")
+else:
+    print(f"O número {num2} é impar")
+
+soma    = num1+num2
+divid   = num1/num2
+mult    = num1*num2
 
 print("Os resultados são:")
 print(
@@ -42,3 +52,6 @@ print("\nEste é o resultado arredondado de bhaskara:")
 print(round(resultado_bhaskara[0],2),
       f",{round(resultado_bhaskara[1],2)}"
       )
+
+
+
